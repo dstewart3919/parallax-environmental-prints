@@ -14,4 +14,5 @@ Open `index.html` in a browser with WebGL 2. It's a single file that loads three
 - **Height field** = a tiling 2 m procedural base material (generated on the GPU) + a 1024² deformation map over the 4 m tray.
 - **Stamping:** each stroke is a GPU pass that presses a signed-distance shape (boot sole with lugs, paw pads and claws, tyre chevrons, round finger groove) into the map, raises a capped rim of displaced material, and marks the pressed area.
 - **Settling** per material: sand slumps to its angle of repose, dirt crumbles less steeply, mud oozes and fills deep prints with water, snow stays crisp.
+- Build notes and next steps: [docs/NOTES.md](docs/NOTES.md).
 - **Rendering:** the view ray marches in world space through the height field, refines the hit with a secant search, then marches toward the sun for a soft self-shadow. Depth-based tint (blue deep snow, damp sand, wet mud), sun colour by elevation, and dynamic resolution while moving.
