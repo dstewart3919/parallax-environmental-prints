@@ -1,7 +1,7 @@
-# Sand, snow, mud & dirt sandbox: how it's built
+# Parallax Environmental Prints: how it's built
 
 Live artifact: https://claude.ai/artifact/TiMLKXEYvYyuJe2gLNUdmC
-Repo: https://github.com/dstewart3919/sand-snow-mud-sandbox (`index.html`).
+Repo: https://github.com/dstewart3919/parallax-environmental-prints (`index.html`). Hosted at https://dstewart3919.github.io/parallax-environmental-prints/
 Companion to the Parallax texture generator (https://dstewart3919.github.io/parallax-texture-generator/). It uses the same stack (three.js r160 from jsdelivr, a single HTML file) and the same look.
 
 ## Height field

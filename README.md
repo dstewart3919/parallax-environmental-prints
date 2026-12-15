@@ -1,4 +1,6 @@
-# Sand, snow, mud & dirt sandbox
+# Parallax Environmental Prints
+
+Live: https://dstewart3919.github.io/parallax-environmental-prints/
 
 Draw boot prints, dog paw prints, tyre tracks and finger lines into sand, snow, mud or dirt, rendered in real time with parallax occlusion mapping on a single flat quad. It's a companion to the [Parallax texture generator](https://dstewart3919.github.io/parallax-texture-generator/).
 

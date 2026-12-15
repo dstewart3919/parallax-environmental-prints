@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sand, snow and mud sandbox</title>
-<meta name="claude:search" content="An interactive 3D sandbox where you drag to press boot prints, dog paw prints, tyre tracks and finger lines into sand, snow or mud inside a wooden tray. The deformation is rendered with parallax occlusion mapping and soft self-shadows on a single flat quad, with height, normal and ray-cost debug views. Similar to deformable snow trails in games.">
+<title>Parallax Environmental Prints</title>
+<meta name="claude:search" content="An interactive 3D sandbox where you drag to press boot prints, dog paw prints, tyre tracks and finger lines into sand, snow, mud or dirt inside a wooden tray. The deformation is rendered with parallax occlusion mapping and soft self-shadows on a single flat quad, with height, normal and ray-cost debug views. Similar to deformable snow trails in games.">
 
 <meta name="description" content="Draw footprints, paw prints, tyre tracks and finger lines into sand, snow and mud, rendered with parallax occlusion mapping and soft self-shadows on a single flat quad.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/overpass@5.0.0/400.css">
@@ -84,7 +84,7 @@ button,select,input{font:inherit;color:inherit}
 <body>
 <div class="app">
   <div class="stage" id="stage">
-    <canvas id="gl" aria-label="3D sandbox. Drag to draw into the surface."></canvas>
+    <canvas id="gl" aria-label="3D tray of ground. Drag to draw into the surface."></canvas>
     <div class="busy" id="busy">Loading three.js…</div>
     <div class="hud" id="hud"></div>
     <div class="ov inp" role="group" aria-label="What a one-finger or left drag does">
@@ -94,7 +94,7 @@ button,select,input{font:inherit;color:inherit}
   </div>
 
   <header class="head">
-    <h1>Sand, snow &amp; mud sandbox</h1>
+    <h1>Parallax Environmental Prints</h1>
     <p>Press prints, paws and tyre tracks into a live height field, rendered with parallax occlusion mapping on a single flat quad.</p>
   </header>
 
